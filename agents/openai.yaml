@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人年度叙事海报"
+  short_description: "从真实记录提炼个人故事，为每个人独立设计封面、视觉风格与系列内页"
+  default_prompt: "请用 $adaptive-year-in-review 将我的年度记录做成一组有个人故事的年终总结海报。"
